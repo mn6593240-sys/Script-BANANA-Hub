@@ -1,0 +1,7 @@
+-- this script created at https://lambloxfruitscript.vercel.app/
+getgenv().ScriptTitle = "BANANA CAT HUB FREE"
+getgenv().ScriptSubTitle = "By DEV_MINH 2005"
+getgenv().ScriptImage = "https://i.ibb.co/yFGL299z/20260531-113224.jpg"
+getgenv().ScriptAuthorName = "DEV_MINH 2005"
+getgenv().ScriptAuthorSubTitle = "DEV_MINH 2005"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hoannhatz/Script/refs/heads/main/EZScript.lua"))()
